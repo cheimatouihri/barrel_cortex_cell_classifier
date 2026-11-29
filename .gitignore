@@ -1,0 +1,11 @@
+
+# data
+converted_data/
+
+Results/
+Tables/
+Figures/
+src/
+*.pkl
+*.h5
+__pycache__/
